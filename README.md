@@ -2,8 +2,9 @@
 
 # Will Wang
 
-**Full-Stack · AI Systems · Audio Tech · Cloud Infrastructure**
+**AI Agent · Harness · Full-Stack Engineering**
 
+[![UC Irvine](https://img.shields.io/badge/UC_Irvine-Anteaters-0064A4?style=flat-square)](https://uci.edu)
 [![Website](https://img.shields.io/badge/Website-willcv.com-007e6b?style=flat-square)](https://www.willcv.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-jiayunwang-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/jiayunwang)
 
@@ -28,9 +29,10 @@
 
 **AI & Audio**  
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![LLM Agents](https://img.shields.io/badge/LLM_Agents_&_RLMF-5b43ad?style=flat-square)
+![AI Agent](https://img.shields.io/badge/AI_Agent-5b43ad?style=flat-square)
+![Agent Harness](https://img.shields.io/badge/Agent_Harness-007e6b?style=flat-square)
+![RLMF](https://img.shields.io/badge/RLMF_&_Eval-3d3d3d?style=flat-square)
 ![ASR & TTS](https://img.shields.io/badge/ASR_&_TTS-007e6b?style=flat-square)
-![Web Audio](https://img.shields.io/badge/Audio_DSP-222222?style=flat-square)
 
 **Web, Backend & Cloud**  
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
